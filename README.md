@@ -1,5 +1,26 @@
-# Credits Concierge — Personal Agents Hackathon, Dec 13 2026
-Frontier Tower, SF. Code freeze 17:00 PT, demos 18:30.
+# Credits Concierge — the agent that pays for itself
+
+[![tests](https://img.shields.io/badge/tests-30%2F30%20Python%20%2B%2028%2F28%20JS-brightgreen)](tests/)
+[![spend cap](https://img.shields.io/badge/spend%20cap-%240.00%20hard%20coded-red)](#trust-model)
+[![Notte](https://img.shields.io/badge/Notte-LIVE%20verified-blue)](docs/NOTTE.md)
+[![license](https://img.shields.io/badge/code-MIT%20%C2%B7%20docs%20CC%20BY%204.0-lightgrey)](LICENSE-CODE)
+[![x402](https://img.shields.io/badge/x402-USDC%20on%20Base-gold)](docs/X402.md)
+
+**Try it:** [builderspace.tech/go](https://www.builderspace.tech/go) (QR landing) ·
+[builderspace.tech/app](https://www.builderspace.tech/app/) (working prototype: one-click
+onboarding, voice agent, tool hub, guided demo tour) ·
+[Ask Humanity](https://ask.fellowship.chat) ·
+[Netvibing card](https://netvibing.com/card/creator-82a5120c2b) ·
+[GitHub](https://github.com/AGIFutureFoundation/credits-concierge)
+
+Personal Agents Hackathon, Dec 13 2026, Frontier Tower, SF. Submitted on BuilderBase
+11:42 PT; edits close 17:00 PT, demos 18:30 PT.
+
+**Honest status (Dec 13):** Notte LIVE verified ($29.98 balance, real session run).
+Sponsor credits OpenAI $100 / Photon $100 / Primitive $500 are **offered, claim-pending —
+$0 held, never counted without in-account evidence**. smol = stub, traceroot = export
+built, voice transport proposed/pending. Bench: public/held-out reported separately,
+only numbers actually run. See `docs/VENDORS.md`, `GAP_ANALYSIS.md`, `RELEASE_NOTES.md`.
 
 ## The chore (real, live, unaided)
 Every hackathon builder leaves credits on the table. Credits Concierge does the chore end to end:
@@ -46,3 +67,12 @@ single source of truth `credits_concierge/catalogue.py`.
 ### Open source
 Code MIT (`LICENSE-CODE`); docs/data CC BY 4.0 (`LICENSE`) — monetised at the
 service layer via x402. See `CONTRIBUTING.md`. Tests: `python3 -m unittest discover -s tests -v`
+
+### Voice agents (proposed stack, not live)
+- **Voice approval** (`credits_concierge/voice.py`): Photon text/voice approval
+  before claim/submit/book — AI disclosure, $0 stated, yes/1 vs no/2,
+  negation-safe parser, unclear never approves, transcript hash-traced.
+- **Ask Humanity voice chore agent**: text a chore, agent calls a consenting
+  callee, books/confirms via Notte, texts proof. Never cold-call/impersonate.
+- Stack proposed pending in-account verification: Photon, LiveKit, Deepgram,
+  Cartesia (do not quote Cartesia credits). No live call claimed. `docs/VOICE.md`.
