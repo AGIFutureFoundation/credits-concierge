@@ -1,10 +1,17 @@
 # Credits Concierge — the agent that pays for itself
 
-[![tests](https://img.shields.io/badge/tests-30%2F30%20Python%20%2B%2028%2F28%20JS-brightgreen)](tests/)
+[![tests](https://img.shields.io/badge/tests-36%2F36%20Python%20%2B%2033%2F33%20JS-brightgreen)](tests/)
 [![spend cap](https://img.shields.io/badge/spend%20cap-%240.00%20hard%20coded-red)](#trust-model)
 [![Notte](https://img.shields.io/badge/Notte-LIVE%20verified-blue)](docs/NOTTE.md)
 [![license](https://img.shields.io/badge/code-MIT%20%C2%B7%20docs%20CC%20BY%204.0-lightgrey)](LICENSE-CODE)
 [![x402](https://img.shields.io/badge/x402-USDC%20on%20Base-gold)](docs/X402.md)
+
+![Credits Concierge vendor stack](docs/assets/vendor-stack.webp)
+
+> 🎬 **Demo video (67s):** [docs/assets/credits-concierge-demo.mp4](docs/assets/credits-concierge-demo.mp4) · ![demo poster](docs/assets/demo-poster.jpg)
+> 📚 **Vivid wiki:** [wiki/index.html](wiki/index.html) · [wiki/WIKI.md](wiki/WIKI.md) · 📸 screenshots in `wiki/assets/`
+> 🧭 **Help others get credits:** [docs/REGISTER_455_GUIDED.md](docs/REGISTER_455_GUIDED.md) — **455 programmes with source apply links** (41 submitted, 22 source-verified, 25 eligible now, 132 gated, 144 to verify, 90 excluded/do-not-apply), from 1,603 deduped records. CSV/JSON: `data/register-455-guided.*`. Statuses per source, never upgraded; recheck provider site; $0 held until evidenced.
+> 🎟 Promo **AGENTS** = free 30-day paid tier at https://www.builderspace.tech/app/#promo
 
 **Try it:** [builderspace.tech/go](https://www.builderspace.tech/go) (QR landing) ·
 [builderspace.tech/app](https://www.builderspace.tech/app/) (working prototype: one-click
@@ -76,3 +83,14 @@ service layer via x402. See `CONTRIBUTING.md`. Tests: `python3 -m unittest disco
   callee, books/confirms via Notte, texts proof. Never cold-call/impersonate.
 - Stack proposed pending in-account verification: Photon, LiveKit, Deepgram,
   Cartesia (do not quote Cartesia credits). No live call claimed. `docs/VOICE.md`.
+
+## 500+ register + agent-to-agent tiers
+1,603 deduped records from existing estate registers (580 baseline + grants500 + sponsors500 + startup-credits). Free teaser search + guided founder checklist in `/app/#register`; paid x402 unlocks routes/gates/evidence/arbitrage. See `docs/REGISTER_AND_TIERS.md`.
+
+## Guided path for founders (help others get the credits)
+1. Search the free register (1,603) at https://www.builderspace.tech/app/#register or the 455 guided table above.
+2. Filter by status: start **eligible now / source-verified**, then gated (clear the recorded gate), recheck **to verify** on the provider site, skip **excluded**.
+3. Confirm entity fit, deadline and terms on the provider's own site — source links may be aggregators.
+4. Apply yourself/agent-assisted; stop at card, password, signature, EIN or payment gates for human approval ($0 cap).
+5. Capture confirmation evidence in the ledger before counting anything. Offered ≠ held; discounts ≠ credits.
+6. Agents: free x402 catalogue/search teaser; paid `/credits/opportunities` $0.05*, `/credits/arbitrage` $0.25*, verification $0.25*, ledger-export $0.50* (*provisional). Provenance travels; personal data never sold; receive-only wallet, agent never signs.
