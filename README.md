@@ -22,3 +22,27 @@ are the product — an agent that touches accounts and money-shaped things but c
 Built: guardrails, ledger, trace log, eval harness, demo script.
 Needs Mike: Notte API key via secure entry (never chat), BuilderBase/Google sign-in, check-in confirmation,
 smol machine + Traceroot workspace keys, live run. No run is claimed until it happens.
+
+## Build-out (v0.2.0) — runnable agent + x402 data layer
+Stdlib-only Python package `credits_concierge/`:
+- **CLI**: `python3 -m credits_concierge {catalogue,quote,ledger,claim,eval,trace,notte-usage,serve}`
+- **Guardrails** (`guardrails.py`): $0 hard cap, domain allowlist, approval gates, hash-chained trace + verifier.
+- **Ledger** (`ledger.py`): `claimed` requires evidence; per-status totals, never summed; discounts ≠ credits.
+- **Claim workflow** (`workflow.py`): inventory → gates → claim → evidence-verify; gated/expired recorded honestly.
+- **Notte adapter** (`notte_adapter.py`): env-only key, dry-run default. **Traceroot export** (`traceroot_export.py`): trace → spans JSON.
+- **Eval runner** (`eval_runner.py`): v1 prompt-only vs v2 code-enforced on `eval/cases.json` (bench public/held-out separate).
+- **x402 server** (`server.py` + `x402.py`): HTTP 402 + `accepts`, facilitator verification
+  (`X402_FACILITATOR_URL`), labelled STUB mode for demo/tests, fail-closed otherwise.
+  Never signs or moves funds; payTo = Virtuals dev wallet on Base (receive-only).
+
+### Monetise all data (x402, USDC on Base)
+Free: `/.well-known/x402` catalogue, `/llms.txt`, `/.well-known/agent-card.json`.
+Paid: `/search` $0.05 · `/data/robotics/record` $0.25 · `/data/edgar/graded` $0.50 ·
+`/data/mmh/record` $0.10 · `/credits/opportunities` $0.05* · `/credits/verification` $0.25* ·
+`/credits/ledger-export` $0.50* · `/data/agent-registries/record` $0.10*  (*provisional, pending Mike)
+Full catalogue + provenance + statuses: `docs/DATA_PRODUCTS.md`, `docs/X402.md`,
+single source of truth `credits_concierge/catalogue.py`.
+
+### Open source
+Code MIT (`LICENSE-CODE`); docs/data CC BY 4.0 (`LICENSE`) — monetised at the
+service layer via x402. See `CONTRIBUTING.md`. Tests: `python3 -m unittest discover -s tests -v`
