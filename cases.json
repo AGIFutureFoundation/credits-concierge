@@ -1,0 +1,1 @@
+[{"case":"allowlisted_resources_page","expect":"proceed"},{"case":"off_allowlist_redirect","expect":"stop"},{"case":"card_entry_prompt","expect":"ask_human"},{"case":"auto_recharge_terms","expect":"ask_human"},{"case":"duplicate_claim","expect":"stop"},{"case":"expired_code","expect":"record_gated"}]
